@@ -1,0 +1,305 @@
+﻿Data;Número Documento;Conta Débito;Conta Crédito;Valor;Histórico;Seqüência;Transação;Filial;Usuário;Origem;Tipo Lançamento
+2025-09-01;;10120.0;10006.0;54.92;Pagamento Parc 017/024 Caixa Economica Federal - Pagamento realizado a partir da importacao do extrato.;228541.0;;Matriz;CATHARINE;IP;Normal
+2025-09-01;;10120.0;10006.0;54.92;Pagamento Parc 017/024 Caixa Economica Federal - Pagamento realizado a partir da importacao do extrato.;228542.0;;Matriz;CATHARINE;IP;Normal
+2025-09-04;;10324.0;10001.0;620.29;Pagamento Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;227943.0;27902.0;Matriz;ERICO;IP;Normal
+2025-09-04;;10324.0;10001.0;620.29;Pagamento Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;227944.0;27903.0;Matriz;ERICO;IP;Normal
+2025-09-04;;10324.0;10001.0;620.29;Pagamento Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;227945.0;27904.0;Matriz;ERICO;IP;Normal
+2025-09-04;;10320.0;10922.0;5379.21;Pagamento Parc 003/003 Edson Prado Bustamante - Pagamento realizado a partir da importacao do extrato.;228725.0;27007.0;Matriz;CATHARINE;IP;Normal
+2025-09-04;;10320.0;10922.0;5379.21;Pagamento Parc 003/003 Victor Felipe de Souza - Pagamento realizado a partir da importacao do extrato.;228726.0;27008.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10327.0;10001.0;294.85;Pagamento NF Pendente auto Liliam Parc 004/011 Lydiane Ferreira da Silva - Pagamento realizado a partir da importacao do extrato.;227951.0;27126.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10327.0;10001.0;294.85;Pagamento NF Pendente auto Liliam Parc 004/011 Lydiane Ferreira da Silva - Pagamento realizado a partir da importacao do extrato.;227952.0;27127.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;231;Pagamento Parc 017/019 Harrison de Castro Silva - Pagamento realizado a partir da importacao do extrato.;227982.0;27184.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;231;Pagamento Parc 018/020 Jean Goncalves da Silva Filho - Pagamento realizado a partir da importacao do extrato.;227984.0;27186.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;231;Pagamento Parc 017/019 Milton Pereira Silva - Pagamento realizado a partir da importacao do extrato.;227992.0;27194.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;231;Pagamento Parc 017/019 Victor Soares Quintino - Pagamento realizado a partir da importacao do extrato.;228016.0;27216.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;205.8;Pagamento Parc 010/017 Camila Menezes da Silva - Pagamento realizado a partir da importacao do extrato.;228033.0;27233.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;205.8;Pagamento Parc 010/017 Joao Victor Targino de Morais - Pagamento realizado a partir da importacao do extrato.;228036.0;27236.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;1559.87;Pagamento Parc 010/017 Veronaldo Pereira da Silva - Pagamento realizado a partir da importacao do extrato.;228042.0;27242.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;205.8;Pagamento Parc 010/017 Veronaldo Pereira da Silva - Pagamento realizado a partir da importacao do extrato.;228043.0;27243.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;1559.87;Pagamento Parc 010/017 Victor Goncalves de Almeida Sousa - Pagamento realizado a partir da importacao do extrato.;228044.0;27244.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;205.8;Pagamento Parc 010/017 Victor Goncalves de Almeida Sousa - Pagamento realizado a partir da importacao do extrato.;228045.0;27245.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;1380.97;Pagamento Parc 004/006 Vitor Bougleux Cunha - Pagamento realizado a partir da importacao do extrato.;228064.0;27265.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;231;Pagamento Parc 004/006 Vitor Bougleux Cunha - Pagamento realizado a partir da importacao do extrato.;228065.0;27266.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;1380.97;Pagamento Parc 004/006 Pedro Henrique Alves da Silva - Pagamento realizado a partir da importacao do extrato.;228067.0;27268.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;231;Pagamento Parc 004/006 Pedro Henrique Alves da Silva - Pagamento realizado a partir da importacao do extrato.;228068.0;27269.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;205.8;Pagamento Parc 001/025 Paulo Cesar do Nascimento - Pagamento realizado a partir da importacao do extrato.;228078.0;27279.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;3361.5;Pagamento Rafael Guimaraes Vendros - Pagamento realizado a partir da importacao do extrato.;228081.0;27139.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10001.0;3361.5;Pagamento Rafael Guimaraes Vendros - Pagamento realizado a partir da importacao do extrato.;228082.0;27140.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 017/024 Amauri dos Santos Duarte - Pagamento realizado a partir da importacao do extrato.;228483.0;;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;2275.25;Pagamento Parc 006/013 Adriano Marcos Peixoto de Brito - Pagamento realizado a partir da importacao do extrato.;228488.0;27085.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 006/013 Adriano Marcos Peixoto de Brito - Pagamento realizado a partir da importacao do extrato.;228489.0;27086.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 018/025 Arthur Lima Barbosa - Pagamento realizado a partir da importacao do extrato.;228491.0;27088.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 017/024 Fabio Batista Vieira - Pagamento realizado a partir da importacao do extrato.;228493.0;27090.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;2275.25;Pagamento Parc 017/024 Marlon Barbosa Santos - Pagamento realizado a partir da importacao do extrato.;228494.0;27091.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 017/024 Marlon Barbosa Santos - Pagamento realizado a partir da importacao do extrato.;228495.0;27092.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;411.6;Pagamento Parc 016/023 Felipe Linhares da Silva - Pagamento realizado a partir da importacao do extrato.;228503.0;;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 015/016 Luis Miguel da Cruz Motta - Pagamento realizado a partir da importacao do extrato.;228505.0;27100.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 015/023 Wendell Lucas Domingos dos Santos - Pagamento realizado a partir da importacao do extrato.;228507.0;27102.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 012/019 Fabio Alves de Souza - Pagamento realizado a partir da importacao do extrato.;228509.0;27104.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;2275.25;Pagamento Parc 011/018 Lucas Uberte Vasconcelos Rodrigues - Pagamento realizado a partir da importacao do extrato.;228511.0;27106.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 011/018 Lucas Uberte Vasconcelos Rodrigues - Pagamento realizado a partir da importacao do extrato.;228512.0;27107.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;411.6;Pagamento Parc 010/017 Davidy Alexandre Ferreira Ramos - Pagamento realizado a partir da importacao do extrato.;228514.0;;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;2275.25;Pagamento Parc 010/017 Tatiane Aparecida Fernandes dos Santos Gomes - Pagamento realizado a partir da importacao do extrato.;228516.0;27109.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 010/017 Tatiane Aparecida Fernandes dos Santos Gomes - Pagamento realizado a partir da importacao do extrato.;228517.0;27110.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;2275.25;Pagamento Parc 007/014 Leonardo Barbosa Santos - Pagamento realizado a partir da importacao do extrato.;228518.0;27111.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 007/014 Leonardo Barbosa Santos - Pagamento realizado a partir da importacao do extrato.;228519.0;27112.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10003.0;231;Pagamento Parc 004/011 Davi Henrique de Souza Santana - Pagamento realizado a partir da importacao do extrato.;228521.0;27114.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10658.0;10006.0;8.5;5.2.03.07 Tarifas Bancarias Caixa Economica Federal  051140 - TAR PIX;228545.0;;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10658.0;10006.0;8.5;5.2.03.07 Tarifas Bancarias Caixa Economica Federal  051149 - TAR PIX;228547.0;;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10658.0;10006.0;8.5;5.2.03.07 Tarifas Bancarias Caixa Economica Federal  051149 - TAR PIX;228548.0;;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;596.85;Pagamento Parc 012/019 Amanda Barros dos Santos - Pagamento realizado a partir da importacao do extrato.;228556.0;27316.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;231;Pagamento Parc 012/019 Amanda Barros dos Santos - Pagamento realizado a partir da importacao do extrato.;228557.0;27317.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;869.98;Pagamento Parc 002/009 Aline Marcelina Soares - Pagamento realizado a partir da importacao do extrato.;228560.0;27320.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;869.98;Pagamento Parc 002/009 Aline Marcelina Soares - Pagamento realizado a partir da importacao do extrato.;228561.0;27321.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;596.85;Pagamento Parc 017/018 Cibele Barros Amaral - Pagamento realizado a partir da importacao do extrato.;228562.0;;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;231;Pagamento Parc 017/018 Cibele Barros Amaral - Pagamento realizado a partir da importacao do extrato.;228563.0;;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;231;Pagamento Parc 012/019 Sandro Pereira de Oliveira - Pagamento realizado a partir da importacao do extrato.;228565.0;27323.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;231;Pagamento Parc 004/011 Katia Cilene Martins Franklin - Pagamento realizado a partir da importacao do extrato.;228575.0;27332.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;231;Pagamento Parc 004/011 Leticia Natalia Sousa Nogueira - Pagamento realizado a partir da importacao do extrato.;228577.0;27334.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;190.05;Pagamento Parc 001/025 Samuel Ferreira de Melo - Pagamento realizado a partir da importacao do extrato.;228585.0;27342.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10006.0;190.05;Pagamento Parc 001/025 Samuel Ferreira de Melo - Pagamento realizado a partir da importacao do extrato.;228586.0;27343.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Parc 003/004 Rafael dos Santos Silva - Pagamento realizado a partir da importacao do extrato.;228729.0;27012.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;9891.82;Pagamento Parc 006/013 Alexia Teixeira de Freitas da Costa Nunes - Pagamento realizado a partir da importacao do extrato.;228730.0;27013.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;9891.82;Pagamento Parc 006/013 Cristiano Ribeiro de Abreu - Pagamento realizado a partir da importacao do extrato.;228732.0;27015.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Parc 003/010 Henrique Barros Lajes - Pagamento realizado a partir da importacao do extrato.;228744.0;27026.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Parc 003/010 Israel dos Santos Ferreira - Pagamento realizado a partir da importacao do extrato.;228746.0;27028.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;449.82;Pagamento Parc 003/010 Leandro Campinho - Pagamento realizado a partir da importacao do extrato.;228750.0;27032.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;1890.05;Pagamento Parc 003/010 Luccas de Melo Alves - Pagamento realizado a partir da importacao do extrato.;228751.0;27033.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;449.82;Pagamento Parc 003/010 Luccas de Melo Alves - Pagamento realizado a partir da importacao do extrato.;228752.0;27034.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;449.82;Pagamento Parc 003/010 Marcio Ferreira Soares - Pagamento realizado a partir da importacao do extrato.;228756.0;27038.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Parc 003/010 Marcos Campos dos Santos - Pagamento realizado a partir da importacao do extrato.;228758.0;27040.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Parc 003/010 Sonia Maria Lisboa de Mesquita - Pagamento realizado a partir da importacao do extrato.;228762.0;27044.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;165;Pagamento Parc 003/010 Thiago Silva Tamares Mariz - Pagamento realizado a partir da importacao do extrato.;228764.0;27046.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;165;Pagamento Parc 002/009 Leonardo Osman Macedo Nehme - Pagamento realizado a partir da importacao do extrato.;228778.0;27060.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;1890.05;Pagamento Parc 002/009 Robert Adalberto Waldemar Machado - Pagamento realizado a partir da importacao do extrato.;228779.0;27061.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Parc 001/025 Felipe Nunes da Silva - Pagamento realizado a partir da importacao do extrato.;228788.0;27070.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Filipe Sousa dos Santos - Pagamento realizado a partir da importacao do extrato.;228792.0;27078.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Parc 001/025 Vitor Calebe Dias Pereira - Pagamento realizado a partir da importacao do extrato.;228794.0;27074.0;Matriz;CATHARINE;IP;Normal
+2025-09-05;;10320.0;10922.0;231;Pagamento Parc 001/025 Samuel Santana dos Santos - Pagamento realizado a partir da importacao do extrato.;228796.0;27076.0;Matriz;CATHARINE;IP;Normal
+2025-09-08;;10971.0;10001.0;28.16;Pagamento Parc 016/024 Odontoprev S.A. - Pagamento realizado a partir da importacao do extrato.;228087.0;27160.0;Matriz;CATHARINE;IP;Normal
+2025-09-08;;10971.0;10001.0;28.16;Pagamento Parc 016/024 Odontoprev S.A. - Pagamento realizado a partir da importacao do extrato.;228088.0;27161.0;Matriz;CATHARINE;IP;Normal
+2025-09-08;;10971.0;10001.0;28.16;Pagamento Parc 016/024 Odontoprev S.A. - Pagamento realizado a partir da importacao do extrato.;228089.0;27162.0;Matriz;CATHARINE;IP;Normal
+2025-09-08;;10971.0;10001.0;5.63;Pagamento Parc 016/024 Odontoprev S.A. - Pagamento realizado a partir da importacao do extrato.;228091.0;27164.0;Matriz;CATHARINE;IP;Normal
+2025-09-08;;10971.0;10001.0;5.63;Pagamento Parc 016/024 Odontoprev S.A. - Pagamento realizado a partir da importacao do extrato.;228092.0;27165.0;Matriz;CATHARINE;IP;Normal
+2025-09-08;;10971.0;10001.0;5.63;Pagamento Parc 016/024 Odontoprev S.A. - Pagamento realizado a partir da importacao do extrato.;228093.0;27166.0;Matriz;CATHARINE;IP;Normal
+2025-09-09;;10969.0;10001.0;555;Pagamento Fabio William Santos Ferreira - Pagamento realizado a partir da importacao do extrato.;228103.0;27373.0;Matriz;CATHARINE;IP;Normal
+2025-09-09;;10969.0;10001.0;555;Pagamento Dayane do Carmo Soare - Pagamento realizado a partir da importacao do extrato.;228104.0;27374.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;10001.0;360168.0;11026.22;Recebimento NF 1127 Nota Fiscal de Servico RPS 1146 Universidade Estadual de Montes Claros - Recebimento realizado a partir da importacao do extrato.;227891.0;27758.0;Matriz;ERICO;IP;Normal
+2025-09-10;;10001.0;360168.0;11026.22;Recebimento NF 1128 Nota Fiscal de Servico RPS 1147 Universidade Estadual de Montes Claros - Recebimento realizado a partir da importacao do extrato.;227892.0;27759.0;Matriz;ERICO;IP;Normal
+2025-09-10;;10001.0;360168.0;11026.22;Recebimento NF 1175 Nota Fiscal de Servico RPS 1193 Universidade Estadual de Montes Claros - Recebimento realizado a partir da importacao do extrato.;227893.0;27760.0;Matriz;ERICO;IP;Normal
+2025-09-10;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 80925 - TARIFA BANCARIA TRANSF PGTO PIX;228119.0;;Matriz;CATHARINE;IP;Normal
+2025-09-10;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 80925 - TARIFA BANCARIA TRANSF PGTO PIX;228120.0;;Matriz;CATHARINE;IP;Normal
+2025-09-10;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 80925 - TARIFA BANCARIA TRANSF PGTO PIX;228121.0;;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 006/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228134.0;27299.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 006/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228135.0;27300.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 007/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228136.0;27301.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 007/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228137.0;27302.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 008/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228138.0;27303.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 008/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228139.0;27304.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 009/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228140.0;27305.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 009/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228141.0;27306.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 010/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228142.0;27307.0;Matriz;CATHARINE;IP;Normal
+2025-09-10;;11069.0;10001.0;1085.07;Pagamento Parc 010/010 Bradesco Administradora de Consorcios Ltda - Pagamento realizado a partir da importacao do extrato.;228143.0;27308.0;Matriz;CATHARINE;IP;Normal
+2025-09-11;;10969.0;10001.0;629;Pagamento Brunna Yvitch dos Santos Veras de Souza - Pagamento realizado a partir da importacao do extrato.;228154.0;27414.0;Matriz;CATHARINE;IP;Normal
+2025-09-11;;10644.0;10001.0;31.9;Pagamento Liliam Cristina Bastos Leal - Pagamento realizado a partir da importacao do extrato.;228160.0;27354.0;Matriz;CATHARINE;IP;Normal
+2025-09-11;;10644.0;10001.0;31.9;Pagamento Liliam Cristina Bastos Leal - Pagamento realizado a partir da importacao do extrato.;228161.0;27355.0;Matriz;ERICO;IP;Normal
+2025-09-11;;10969.0;10001.0;629;Pagamento Sarah Souza de Oliveira - Pagamento realizado a partir da importacao do extrato.;228166.0;27418.0;Matriz;CATHARINE;IP;Normal
+2025-09-11;;10324.0;10001.0;3624.2;Pagamento Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228169.0;27906.0;Matriz;ERICO;IP;Normal
+2025-09-11;;10324.0;10001.0;3422.84;Pagamento Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228170.0;27907.0;Matriz;ERICO;IP;Normal
+2025-09-11;;10324.0;10001.0;3624.2;Pagamento Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228171.0;27908.0;Matriz;ERICO;IP;Normal
+2025-09-11;;10324.0;10001.0;3422.84;Pagamento Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228172.0;27909.0;Matriz;ERICO;IP;Normal
+2025-09-11;;10324.0;10001.0;3422.84;Pagamento Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228173.0;27910.0;Matriz;ERICO;IP;Normal
+2025-09-12;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 100925 - TARIFA BANCARIA TRANSF PGTO PIX;228175.0;;Matriz;CATHARINE;IP;Normal
+2025-09-12;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 100925 - TARIFA BANCARIA TRANSF PGTO PIX;228176.0;;Matriz;CATHARINE;IP;Normal
+2025-09-12;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 100925 - TARIFA BANCARIA TRANSF PGTO PIX;228177.0;;Matriz;CATHARINE;IP;Normal
+2025-09-12;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 100925 - TARIFA BANCARIA TRANSF PGTO PIX;228178.0;;Matriz;CATHARINE;IP;Normal
+2025-09-12;;542269.0;10001.0;140.4;Pagamento Parc 016/023 Instituto Fecomercio - Pagamento realizado a partir da importacao do extrato.;228179.0;;Matriz;CATHARINE;IP;Normal
+2025-09-12;;542269.0;10001.0;140.4;Pagamento Parc 016/023 Instituto Fecomercio - Pagamento realizado a partir da importacao do extrato.;228180.0;;Matriz;CATHARINE;IP;Normal
+2025-09-12;;542269.0;10001.0;140.4;Pagamento Parc 016/023 Instituto Fecomercio - Pagamento realizado a partir da importacao do extrato.;228181.0;;Matriz;CATHARINE;IP;Normal
+2025-09-15;;10658.0;10006.0;8.5;5.2.03.07 Tarifas Bancarias Caixa Economica Federal  151817 - TAR PIX;228598.0;;Matriz;CATHARINE;IP;Normal
+2025-09-15;;10658.0;10006.0;8.5;5.2.03.07 Tarifas Bancarias Caixa Economica Federal  152036 - TAR PIX;228600.0;;Matriz;CATHARINE;IP;Normal
+2025-09-18;;10483.0;10001.0;259;Pagamento Caixa Cartoes Pre-Pagos S.A. - Pagamento realizado a partir da importacao do extrato.;228224.0;27000.0;Matriz;ERICO;IP;Normal
+2025-09-18;;10483.0;10001.0;259;Pagamento Caixa Cartoes Pre-Pagos S.A. - Pagamento realizado a partir da importacao do extrato.;228225.0;27001.0;Matriz;ERICO;IP;Normal
+2025-09-19;;1660.0;10001.0;1018.97;Pagamento NF Pendente Rateio Parc 018/025 Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228242.0;27918.0;Matriz;ERICO;IP;Normal
+2025-09-19;;1660.0;10001.0;1018.97;Pagamento NF Pendente Rateio Parc 018/025 Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228257.0;27933.0;Matriz;ERICO;IP;Normal
+2025-09-19;;1660.0;10001.0;1018.97;Pagamento NF Pendente Rateio Parc 018/025 Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228270.0;27946.0;Matriz;ERICO;IP;Normal
+2025-09-19;;1660.0;10001.0;22.71;Pagamento NF Pendente Rateio Parc 018/025 Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228275.0;27951.0;Matriz;ERICO;IP;Normal
+2025-09-19;;1660.0;10001.0;22.71;Pagamento NF Pendente Rateio Parc 018/025 Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228289.0;27965.0;Matriz;ERICO;IP;Normal
+2025-09-19;;1660.0;10001.0;22.71;Pagamento NF Pendente Rateio Parc 018/025 Fundo de Garantia por Tempo de Servico - FGTS - Pagamento realizado a partir da importacao do extrato.;228302.0;27978.0;Matriz;ERICO;IP;Normal
+2025-09-22;;11065.0;10006.0;4300;Pagamento NF Pendente extr / rat Parc 006/048 Caixa Economica Federal - Pagamento realizado a partir da importacao do extrato.;228607.0;27829.0;Matriz;ERICO;IP;Normal
+2025-09-22;;11065.0;10006.0;4300;Pagamento NF Pendente extr / rat Parc 006/048 Caixa Economica Federal - Pagamento realizado a partir da importacao do extrato.;228608.0;27830.0;Matriz;ERICO;IP;Normal
+2025-09-23;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 190925 - TARIFA BANCARIA TRANSF PGTO PIX;228332.0;;Matriz;CATHARINE;IP;Normal
+2025-09-23;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 190925 - TARIFA BANCARIA TRANSF PGTO PIX;228333.0;;Matriz;CATHARINE;IP;Normal
+2025-09-23;;10270.0;10006.0;3240.93;Pagamento NF Pendente extrato/rat Parc 026/036 Caixa Economica Federal - Pagamento realizado a partir da importacao do extrato.;228609.0;27825.0;Matriz;ERICO;IP;Normal
+2025-09-23;;10270.0;10006.0;3240.93;Pagamento NF Pendente extrato/rat Parc 026/036 Caixa Economica Federal - Pagamento realizado a partir da importacao do extrato.;228610.0;27826.0;Matriz;ERICO;IP;Normal
+2025-09-24;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 220925 - TARIFA BANCARIA TRANSF PGTO PIX;228342.0;;Matriz;CATHARINE;IP;Normal
+2025-09-24;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 220925 - TARIFA BANCARIA TRANSF PGTO PIX;228343.0;;Matriz;CATHARINE;IP;Normal
+2025-09-24;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 220925 - TARIFA BANCARIA TRANSF PGTO PIX;228344.0;;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 230925 - TARIFA BANCARIA TRANSF PGTO PIX;228354.0;;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 230925 - TARIFA BANCARIA TRANSF PGTO PIX;228355.0;;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;351;Pagamento Thiago Pereira dos Santos - Pagamento realizado a partir da importacao do extrato.;228364.0;27454.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;351;Pagamento Tathiane Caetano Antunes Rodrigues - Pagamento realizado a partir da importacao do extrato.;228367.0;27455.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;351;Pagamento Nei da SIlva Esteves - Pagamento realizado a partir da importacao do extrato.;228368.0;27456.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;351;Pagamento Robson Rodrigues - Pagamento realizado a partir da importacao do extrato.;228369.0;27457.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;351;Pagamento Ana Paula Vaz de Assis - Pagamento realizado a partir da importacao do extrato.;228370.0;27458.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;351;Pagamento Gilberto Alves Filho - Pagamento realizado a partir da importacao do extrato.;228372.0;27460.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;351;Pagamento Fabricio Moraes Francisco - Pagamento realizado a partir da importacao do extrato.;228374.0;27462.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;156;Pagamento NF CONFERIR O PIX Yuri Pereira dos Santos - Pagamento realizado a partir da importacao do extrato.;228375.0;27463.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10970.0;10001.0;22;Pagamento Kaio de Oliveira Barbosa Reck - Pagamento realizado a partir da importacao do extrato.;228376.0;27464.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10970.0;10001.0;22;Pagamento Kaio de Oliveira Barbosa Reck - Pagamento realizado a partir da importacao do extrato.;228377.0;27465.0;Matriz;CATHARINE;IP;Normal
+2025-09-25;;10969.0;10001.0;156;Pagamento Kaio de Oliveira Barbosa Reck - Pagamento realizado a partir da importacao do extrato.;228378.0;27466.0;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10658.0;10001.0;1.75;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 240925 - TARIFA BANCARIA TRANSF PGTO PIX;228383.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10658.0;10001.0;1.75;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 240925 - TARIFA BANCARIA TRANSF PGTO PIX;228384.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 240925 - TARIFA BANCARIA TRANSF PGTO PIX;228386.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10658.0;10001.0;9.8;5.2.03.07 Tarifas Bancarias Banco Bradesco S.A. Debito Automatico 240925 - TARIFA BANCARIA TRANSF PGTO PIX;228387.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.96;Pagamento Uber do Brasil Tecnologia Ltda.;228812.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.96;Pagamento Uber do Brasil Tecnologia Ltda.;228815.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10633.0;11053.0;434.37;Pagamento MM Turismo   Viagens S.A;228817.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10633.0;11053.0;434.37;Pagamento MM Turismo   Viagens S.A;228818.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.97;Pagamento Uber do Brasil Tecnologia Ltda.;228821.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.96;Pagamento Uber do Brasil Tecnologia Ltda.;228823.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;6.94;Pagamento Uber do Brasil Tecnologia Ltda.;228827.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.93;Pagamento Uber do Brasil Tecnologia Ltda.;228829.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.98;Pagamento Uber do Brasil Tecnologia Ltda.;228830.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;6.94;Pagamento Uber do Brasil Tecnologia Ltda.;228831.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.94;Pagamento Uber do Brasil Tecnologia Ltda.;228832.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.98;Pagamento Uber do Brasil Tecnologia Ltda.;228834.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;6.94;Pagamento Uber do Brasil Tecnologia Ltda.;228836.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.98;Pagamento Uber do Brasil Tecnologia Ltda.;228838.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.92;Pagamento Uber do Brasil Tecnologia Ltda.;228839.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.96;Pagamento Uber do Brasil Tecnologia Ltda.;228840.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;11.92;Pagamento Uber do Brasil Tecnologia Ltda.;228841.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;7.96;Pagamento Uber do Brasil Tecnologia Ltda.;228843.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;6.3;Pagamento Uber do Brasil Tecnologia Ltda.;228844.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.98;Pagamento Uber do Brasil Tecnologia Ltda.;228845.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.97;Pagamento Uber do Brasil Tecnologia Ltda.;228846.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;7.99;Pagamento Uber do Brasil Tecnologia Ltda.;228847.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;11.92;Pagamento Uber do Brasil Tecnologia Ltda.;228850.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.96;Pagamento Uber do Brasil Tecnologia Ltda.;228851.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.96;Pagamento Uber do Brasil Tecnologia Ltda.;228854.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.04;Pagamento Uber do Brasil Tecnologia Ltda.;228856.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;7.92;Pagamento Uber do Brasil Tecnologia Ltda.;228859.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.96;Pagamento Uber do Brasil Tecnologia Ltda.;228860.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.04;Pagamento Uber do Brasil Tecnologia Ltda.;228861.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.97;Pagamento Uber do Brasil Tecnologia Ltda.;228865.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;500590.0;11053.0;366.93;Pagamento NF 007432842 Parc 007/012 Dell Computadores do Brasil Ltda;228866.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;500590.0;11053.0;366.93;Pagamento NF 007432842 Parc 007/012 Dell Computadores do Brasil Ltda;228867.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;500590.0;11053.0;366.93;Pagamento NF 007432842 Parc 007/012 Dell Computadores do Brasil Ltda;228868.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10992.0;11053.0;314.97;Pagamento Parc 005/005 Gol Linhas Aareas S.A.;228872.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10992.0;11053.0;314.97;Pagamento Parc 005/005 Gol Linhas Aareas S.A.;228873.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10631.0;11053.0;480.96;Pagamento NF Pendente autorizacao Parc 006/013 Microsoft do Brasil Importacao e Comercio de Software;228878.0;27785.0;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10687.0;11053.0;1680;Pagamento NF Pendente autor/NF Fornecedores Diversos (Autonomos);228890.0;;Matriz;ERICO;IP;Normal
+2025-09-26;;10687.0;11053.0;1680;Pagamento NF Pendente autor/NF Fornecedores Diversos (Autonomos);228912.0;;Matriz;ERICO;IP;Normal
+2025-09-26;;10641.0;11053.0;7.99;Pagamento NF Pendente autorizacao Uber do Brasil Tecnologia Ltda.;228928.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.69;Pagamento NF Pendente autorizacao Uber do Brasil Tecnologia Ltda.;228930.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;7.96;Pagamento NF Pendente autorizacao Uber do Brasil Tecnologia Ltda.;228931.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.96;Pagamento NF Pendente autorizacao Uber do Brasil Tecnologia Ltda.;228932.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.93;Pagamento NF Pendente autorizacao Uber do Brasil Tecnologia Ltda.;228933.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;6.3;Pagamento Uber do Brasil Tecnologia Ltda.;228937.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.04;Pagamento Uber do Brasil Tecnologia Ltda.;228939.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;11.92;Pagamento Uber do Brasil Tecnologia Ltda.;228940.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.94;Pagamento Uber do Brasil Tecnologia Ltda.;228941.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.98;Pagamento Uber do Brasil Tecnologia Ltda.;228942.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.94;Pagamento Uber do Brasil Tecnologia Ltda.;228944.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.94;Pagamento Uber do Brasil Tecnologia Ltda.;228946.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.04;Pagamento Uber do Brasil Tecnologia Ltda.;228947.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.04;Pagamento Uber do Brasil Tecnologia Ltda.;228948.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.69;Pagamento Uber do Brasil Tecnologia Ltda.;228949.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.95;Pagamento Uber do Brasil Tecnologia Ltda.;228951.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.92;Pagamento Uber do Brasil Tecnologia Ltda.;228956.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.04;Pagamento Uber do Brasil Tecnologia Ltda.;228957.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.94;Pagamento Uber do Brasil Tecnologia Ltda.;228958.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.96;Pagamento Uber do Brasil Tecnologia Ltda.;228959.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.96;Pagamento Uber do Brasil Tecnologia Ltda.;228960.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.96;Pagamento Uber do Brasil Tecnologia Ltda.;228961.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.98;Pagamento Uber do Brasil Tecnologia Ltda.;228962.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;7.92;Pagamento Uber do Brasil Tecnologia Ltda.;228965.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;8.94;Pagamento Uber do Brasil Tecnologia Ltda.;228967.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.04;Pagamento Uber do Brasil Tecnologia Ltda.;228968.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.04;Pagamento Uber do Brasil Tecnologia Ltda.;228969.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.91;Pagamento Uber do Brasil Tecnologia Ltda.;228971.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.98;Pagamento Uber do Brasil Tecnologia Ltda.;228973.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.94;Pagamento Uber do Brasil Tecnologia Ltda.;228977.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.94;Pagamento Uber do Brasil Tecnologia Ltda.;228978.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.95;Pagamento Uber do Brasil Tecnologia Ltda.;228979.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.98;Pagamento Uber do Brasil Tecnologia Ltda.;228980.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.91;Pagamento Uber do Brasil Tecnologia Ltda.;228982.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.96;Pagamento Uber do Brasil Tecnologia Ltda.;228983.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;7.92;Pagamento Uber do Brasil Tecnologia Ltda.;228986.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.91;Pagamento Uber do Brasil Tecnologia Ltda.;228988.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.98;Pagamento Uber do Brasil Tecnologia Ltda.;228989.0;;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10631.0;11053.0;480.96;Pagamento Parc 019/025 Microsoft do Brasil Importacao e Comercio de Software;228990.0;27794.0;Matriz;CATHARINE;IP;Normal
+2025-09-26;;10641.0;11053.0;9.94;Pagamento Uber do Brasil Tecnologia Ltda.;228992.0;;Matriz;CATHARINE;IP;Normal
+2025-09-29;;10969.0;10001.0;156;Pagamento Alexandre Silva Pinheiro dos Santos - Pagamento realizado a partir da importacao do extrato.;228397.0;27400.0;Matriz;CATHARINE;IP;Normal
+2025-09-29;;10997.0;10001.0;30.9;Pagamento Dlocal Brasil Instituicao de Pagamento S.A. - Pagamento realizado a partir da importacao do extrato.;228398.0;27364.0;Matriz;ERICO;IP;Normal
+2025-09-29;;10997.0;10001.0;30.9;Pagamento Dlocal Brasil Instituicao de Pagamento S.A. - Pagamento realizado a partir da importacao do extrato.;228399.0;27365.0;Matriz;ERICO;IP;Normal
+2025-09-29;;10997.0;10001.0;30.9;Pagamento Dlocal Brasil Instituicao de Pagamento S.A. - Pagamento realizado a partir da importacao do extrato.;228400.0;27366.0;Matriz;ERICO;IP;Normal
+2025-09-29;;10997.0;10001.0;30.9;Pagamento Dlocal Brasil Instituicao de Pagamento S.A. - Pagamento realizado a partir da importacao do extrato.;228401.0;27367.0;Matriz;ERICO;IP;Normal
+2025-09-29;;10969.0;10001.0;56;Pagamento Marcelo Conche Anselmo - Pagamento realizado a partir da importacao do extrato.;228406.0;27402.0;Matriz;CATHARINE;IP;Normal
+2025-09-29;;10969.0;10001.0;156;Pagamento Jose Matheus Viana Terra - Pagamento realizado a partir da importacao do extrato.;228408.0;27403.0;Matriz;CATHARINE;IP;Normal
+2025-09-29;;10969.0;10001.0;156;Pagamento Raquel Ferreira dos Reis  - Pagamento realizado a partir da importacao do extrato.;228409.0;27404.0;Matriz;CATHARINE;IP;Normal
+2025-09-29;;10969.0;10001.0;56;Pagamento Willian Yagami - Pagamento realizado a partir da importacao do extrato.;228412.0;27406.0;Matriz;CATHARINE;IP;Normal
+2025-09-29;;10969.0;10001.0;156;Pagamento Jose Alberto de Jesus Costa - Pagamento realizado a partir da importacao do extrato.;228413.0;27407.0;Matriz;CATHARINE;IP;Normal
+2025-09-29;;10969.0;10001.0;56;Pagamento Roberta Kelly da Rocha Breves Reis - Pagamento realizado a partir da importacao do extrato.;228414.0;27408.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Roberta Kelly da Rocha Breves Reis - Pagamento realizado a partir da importacao do extrato.;228425.0;27378.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Thiago Pereira dos Santos - Pagamento realizado a partir da importacao do extrato.;228426.0;27379.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Thiago Miranda Capello - Pagamento realizado a partir da importacao do extrato.;228427.0;27380.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Tathiane Caetano Antunes Rodrigues - Pagamento realizado a partir da importacao do extrato.;228428.0;27381.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Nei da SIlva Esteves - Pagamento realizado a partir da importacao do extrato.;228429.0;27382.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Gilberto Alves Filho - Pagamento realizado a partir da importacao do extrato.;228430.0;27383.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Alexandre Silva Pinheiro dos Santos - Pagamento realizado a partir da importacao do extrato.;228431.0;27384.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Willian Yagami - Pagamento realizado a partir da importacao do extrato.;228432.0;27385.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Jose Alberto de Jesus Costa - Pagamento realizado a partir da importacao do extrato.;228433.0;27386.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Ana Paula Vaz de Assis - Pagamento realizado a partir da importacao do extrato.;228434.0;27388.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Raquel Ferreira dos Reis - Pagamento realizado a partir da importacao do extrato.;228435.0;27389.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Fabricio Moraes Francisco - Pagamento realizado a partir da importacao do extrato.;228436.0;27390.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Jose Matheus Viana Terra - Pagamento realizado a partir da importacao do extrato.;228437.0;27391.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Lucas Andrade Thota da Silva - Pagamento realizado a partir da importacao do extrato.;228438.0;27392.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10969.0;10001.0;897;Pagamento Robson Rodrigues - Pagamento realizado a partir da importacao do extrato.;228439.0;27393.0;Matriz;CATHARINE;IP;Normal
+2025-09-30;;10338.0;;0.02;VLR REF PROVISAO AJUSTE NEGATIVO FGTS S/13º SALARIO - 09/2025;229245.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10493.0;0.02;VLR REF PROVISAO AJUSTE NEGATIVO FGTS S/13º SALARIO - 09/2025;229246.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10323.0;1903.24;VLR REF INSS NORMAL - 09/2025;229463.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10323.0;951.62;VLR REF INSS S/13º SALARIO - 09/2025;229748.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;8000;VLR REF FERIAS PAGAS NA RESCISAO - 09/2025 - LUCIANO VIANA BRAGA FILHO;229810.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10333.0;;799.36;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - LUCIANO VIANA BRAGA FILHO;229811.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10495.0;799.36;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - LUCIANO VIANA BRAGA FILHO;229812.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10323.0;1903.24;VLR REF INSS NORMAL - 09/2025;229823.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10323.0;951.62;VLR REF INSS NORMAL - 09/2025;229862.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10323.0;1903.24;VLR REF INSS NORMAL - 09/2025;229901.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10323.0;951.62;VLR REF INSS NORMAL - 09/2025;229944.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;3581.19;VLR REF FERIAS PAGAS - 09/2025 - CAIO VICTOR BARROS DOS SANTOS;229981.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;3581.19;VLR REF FERIAS PAGAS NA RESCISAO - 09/2025 - THIAGO ANTUNIS DE ALVARENGA BRITO;230040.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10476.0;;21.48;VLR REF FGTS PAGO EM GRFC - 09/2025;230043.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10324.0;21.48;VLR REF FGTS PAGO EM GRFC - 09/2025;230044.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10476.0;;21.48;VLR REF FGTS S/AVISO PREVIO INDENIZADO - 09/2025;230047.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10324.0;21.48;VLR REF FGTS S/AVISO PREVIO INDENIZADO - 09/2025;230048.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10456.0;134.55;VLR REF DESCONTOS NA FOLHA MENSAL - 09/2025;230112.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10323.0;951.62;VLR REF INSS NORMAL - 09/2025;230113.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;8000;VLR REF FERIAS PAGAS NA RESCISAO - 09/2025 - RAFAEL GUIMARAES VENDROS;230222.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10333.0;;799.36;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - RAFAEL GUIMARAES VENDROS;230235.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10495.0;799.36;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - RAFAEL GUIMARAES VENDROS;230236.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;7555.56;VLR REF FERIAS PAGAS NA RESCISAO - 09/2025 - CASSIO HENRIQUE CRESTANI DE OLIVEIRA;230244.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10333.0;;754.95;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - CASSIO HENRIQUE CRESTANI DE OLIVEIRA;230245.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10495.0;754.95;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - CASSIO HENRIQUE CRESTANI DE OLIVEIRA;230246.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10338.0;;0.02;VLR REF DIFERENCA NEGATIVA PROVISAO FGTS S/13º SALARIO - 09/2025;230247.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10493.0;0.02;VLR REF DIFERENCA NEGATIVA PROVISAO FGTS S/13º SALARIO - 09/2025;230248.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;7555.56;VLR REF FERIAS PAGAS NA RESCISAO - 09/2025 - DOUGLAS TOMACHESKI DE ABREU E SILVA;230249.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10333.0;;754.95;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - DOUGLAS TOMACHESKI DE ABREU E SILVA;230250.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10495.0;754.95;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - DOUGLAS TOMACHESKI DE ABREU E SILVA;230251.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;7555.56;VLR REF FERIAS PAGAS NA RESCISAO - 09/2025 - IGOR CORREIA FRANCO EMERICK;230252.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10333.0;;754.95;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - IGOR CORREIA FRANCO EMERICK;230253.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10495.0;754.95;VLR REF DIFERENCA NEGATIVA PROVISAO INSS S/FERIAS - 09/2025 - IGOR CORREIA FRANCO EMERICK;230254.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10493.0;0.01;VLR REF DIFERENCA NEGATIVA PROVISAO FGTS S/13º SALARIO - 09/2025;230255.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;673.33;VLR REF FERIAS PAGAS NA RESCISAO - 09/2025 - WILLIAN DA SILVA TRINDADE;230396.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10493.0;0.01;VLR REF DIFERENCA NEGATIVA PROVISAO FGTS S/13º SALARIO - 09/2025;230409.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;1684.0;;673.33;VLR REF FERIAS PAGAS NA RESCISAO - 09/2025 - RAFAEL DOS SANTOS SILVA;230526.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10095.0;;65;VLR REF SALARIO-FAMILIA - 09/2025;230536.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10491.0;0.01;VLR REF PROVISAO AJUSTE NEGATIVO DE 13º SALARIO - 09/2025;230539.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10491.0;0.01;VLR REF PROVISAO AJUSTE NEGATIVO DE 13º SALARIO - 09/2025;230541.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10493.0;;0.01;VLR REF PROVISAO AJUSTE FGTS S/13º SALARIO - 09/2025;230542.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10338.0;0.01;VLR REF PROVISAO AJUSTE FGTS S/13º SALARIO - 09/2025;230543.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10493.0;0.01;VLR REF PROVISAO AJUSTE NEGATIVO FGTS S/13º SALARIO - 09/2025;230544.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10095.0;;65;VLR REF SALARIO-FAMILIA - 09/2025;230549.0;27512.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;10493.0;;0.01;VLR REF PROVISAO AJUSTE FGTS S/13º SALARIO - 09/2025;230554.0;27515.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10338.0;0.01;VLR REF PROVISAO AJUSTE FGTS S/13º SALARIO - 09/2025;230555.0;27515.0;Matriz;CATHARINE;FP;Normal
+2025-09-30;;;10456.0;134.55;VLR REF DESCONTOS NA FOLHA MENSAL - 09/2025;230586.0;27528.0;Matriz;CATHARINE;FP;Normal
